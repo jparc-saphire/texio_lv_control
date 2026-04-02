@@ -1,0 +1,3 @@
+host : '192.168.10.2'
+port : 2268
+init_command : "#AL REN \r"
